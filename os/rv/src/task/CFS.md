@@ -136,3 +136,4 @@ sp: top of the kernel_stack that consists of all the task frames: offset to actu
 
 vruntime of this newly spawned task is the min of current Running task's vruntime or min vruntime of Ready tasks: no going below either number
 
+**Interrupts and Preemption**
